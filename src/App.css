@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "AlbertSansBold";
+    src: url(../src/assets/fonts/AlbertSansBold.ttf);
+}
+
+
+@font-face {
+    font-family: "AlbertSansMedium";
+    src: url(../src/assets/fonts/AlbertSansMedium.ttf);
+}
+
+@font-face {
+    font-family: "AlbertSansRegular";
+    src: url(../src/assets/fonts/AlbertSansRegular.ttf);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
