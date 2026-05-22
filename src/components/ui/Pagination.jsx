@@ -1,4 +1,4 @@
-import { useState } from "react";
+
 import { useEffect } from "react";
 export const Pagination = ({ totalPages = 3, currentPage, setCurrentPage }) => {
      useEffect(() => {

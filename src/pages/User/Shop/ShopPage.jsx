@@ -1,7 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { ArrowDown } from "@/components/icons";
 import { DropDown } from "@/components/ui/DropDown";
-import { Pagination } from "@/components/ui/pagination";
+import { Pagination } from "@/components/ui/Pagination";
 import { ProductCard } from "@/components/ui/ProductCard";
 import { useGetProductsQuery } from "@/redux/services/admin/products.Api";
 import { useState } from "react"; // NEW
@@ -37,15 +37,15 @@ export const ShopPage = () => {
 
   return (
     <div className="bg-white">
-      <div className="max-w-7xl mx-auto px-6 py-10">
+      <div className="px-6 py-10 mx-auto max-w-7xl">
         <p className="text-sm text-gray-400">
-          <Link to="/" className="cursor-pointer hover:text-black transition">
+          <Link to="/" className="transition cursor-pointer hover:text-black">
             Home
           </Link>
           <span className="mx-2">/</span>
           <Link
             to="/shop/accessories"
-            className="cursor-pointer hover:text-black transition"
+            className="transition cursor-pointer hover:text-black"
           >
             Shop
           </Link>
@@ -63,7 +63,7 @@ export const ShopPage = () => {
             : "Shop"}
         </h1>
 
-        {/* <div className="mt-12 flex items-center justify-between gap-8">
+        {/* <div className="flex items-center justify-between gap-8 mt-12">
           <div className="flex flex-wrap items-center gap-x-12 gap-y-6">
             <DropDown />
 
@@ -93,7 +93,7 @@ export const ShopPage = () => {
           </button>
         </div> */}
 
-        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 gap-10 mt-10 sm:grid-cols-2 lg:grid-cols-4">
           {displayProducts?.map((p) => (
             <ProductCard key={p._id} product={p} />
           ))}

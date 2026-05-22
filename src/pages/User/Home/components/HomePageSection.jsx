@@ -17,7 +17,7 @@ export const HomePageSection = () => {
   return (
     <>
       <div className="grid items-start grid-cols-1 gap-5 lg:grid-cols-12">
-        <div className="mt-22 lg:col-span-5 pt-2">
+        <div className="pt-2 mt-22 lg:col-span-5">
           <h1 className="text-center flex justify-center text-3xl font-black leading-[1.05]">
             Ring Packs and <br /> Matching Sets
           </h1>
@@ -26,26 +26,13 @@ export const HomePageSection = () => {
             NOW ONLY $7 – LIMITED TIME ONLY
           </p>
 
-          <div className="mt-7 flex justify-center">
+          <div className="flex justify-center mt-7">
             <div
-              className="
-                group relative overflow-hidden
-                inline-flex items-center justify-center
-                rounded-full bg-black
-                px-8 py-3
-                text-sm font-semibold tracking-wide text-white
-               cursor-pointer
-              "
+              className="relative inline-flex items-center justify-center px-8 py-3 overflow-hidden text-sm font-semibold tracking-wide text-white bg-black rounded-full cursor-pointer group"
             >
               {/* SAĞA UZANAN QAT */}
               <span
-                className="
-                  absolute inset-y-0 right-0
-                  w-12 bg-slate
-                  scale-x-0 origin-right
-                  transition-transform duration-300
-                  group-hover:scale-x-100
-                "
+                className="absolute inset-y-0 right-0 w-12 transition-transform duration-300 origin-right scale-x-0 bg-slate group-hover:scale-x-100"
               />
 
               {/* TEXT */}
@@ -74,7 +61,7 @@ export const HomePageSection = () => {
               <img
                 src={hero2}
                 alt="Hero left"
-                className="h-full w-full object-contain bg-white"
+                className="object-contain w-full h-full bg-white"
               />
             </div>
 
@@ -82,7 +69,7 @@ export const HomePageSection = () => {
               <img
                 src={hero1}
                 alt="Hero right"
-                className="h-full w-full object-contain bg-white"
+                className="object-contain w-full h-full bg-white"
               />
             </div>
           </div>
@@ -90,12 +77,12 @@ export const HomePageSection = () => {
       </div>
 
       {/* FEATURES */}
-      <div className="mt-14 grid grid-cols-1 gap-8 md:grid-cols-4 transition duration-300">
+      <div className="grid grid-cols-1 gap-8 transition duration-300 mt-14 md:grid-cols-4">
         {/* 1 */}
         <div className="flex items-start gap-4">
           <img
             src="https://demo.theme-sky.com/jaroti/wp-content/uploads/2023/02/icon-2x-1-1.png"
-            className="w-14 h-14 shrink-0 transition duration-300"
+            className="transition duration-300 w-14 h-14 shrink-0"
             alt="Free Shipping"
           />
           <div className="flex-1">
@@ -157,36 +144,22 @@ export const HomePageSection = () => {
 
       {/* //2SHEKIL OLAN// */}
 
-      <div className=" mt-20 gap-4 grid grid-cols-1 md:grid-cols-2">
-        <div className="relative group overflow-hidden">
+      <div className="grid grid-cols-1 gap-4 mt-20 md:grid-cols-2">
+        <div className="relative overflow-hidden group">
           <img
             src="https://demo.theme-sky.com/jaroti/wp-content/uploads/2022/12/banner-1.jpg"
-            className="
-      block w-full
-      transition-transform duration-500
-      group-hover:scale-115   // 
-    "
+            className="block w-full transition-transform duration-500 group-hover:scale-115 //"
             alt=""
           />
 
-          <div className="translate-y-26 absolute inset-0 flex flex-col items-center justify-center text-black">
+          <div className="absolute inset-0 flex flex-col items-center justify-center text-black translate-y-26">
             <p className="text-xl font-bold">UP TO 20 OFF</p>
-            <p className="font-bold text-5xl">Love Your Way</p>
+            <p className="text-5xl font-bold">Love Your Way</p>
 
-            <div className="mt-7 flex justify-center">
+            <div className="flex justify-center mt-7">
               <a
                 to="#"
-                className="
-          group relative
-          inline-flex items-center
-          overflow-hidden
-          rounded-full bg-black
-          px-8 py-3
-          text-sm font-semibold tracking-wide text-white
-          origin-center               
-          transition-transform duration-300
-          group-hover:scale-105        
-        "
+                className="relative inline-flex items-center px-8 py-3 overflow-hidden text-sm font-semibold tracking-wide text-white transition-transform duration-300 origin-center bg-black rounded-full group group-hover:scale-105"
               >
                 <span className="relative z-10">
                   SHOP NOW
@@ -194,12 +167,7 @@ export const HomePageSection = () => {
 
 
                 <span
-                  className="
-            relative z-10 ml-2
-            translate-x-0
-            transition-transform duration-300
-            group-hover:translate-x-2
-          "
+                  className="relative z-10 ml-2 transition-transform duration-300 translate-x-0 group-hover:translate-x-2"
                 >
                   <i className="bi bi-chevron-right"></i>
                 </span>
@@ -207,7 +175,7 @@ export const HomePageSection = () => {
             </div>
           </div>
         </div>
-        <div className="relative group overflow-hidden ">
+        <div className="relative overflow-hidden group ">
           <img
             src="https://demo.theme-sky.com/jaroti/wp-content/uploads/2022/12/banner-2.jpg"
             className="
@@ -218,24 +186,14 @@ export const HomePageSection = () => {
             alt=""
           />
 
-          <div className="translate-y-26 absolute inset-0 flex flex-col items-center justify-center text-black">
+          <div className="absolute inset-0 flex flex-col items-center justify-center text-black translate-y-26">
             <p className="text-xl font-bold">NEW COLLECTION</p>
-            <p className="font-bold text-5xl">Mix Layered Necklace</p>
+            <p className="text-5xl font-bold">Mix Layered Necklace</p>
 
-            <div className="mt-7 flex justify-center">
+            <div className="flex justify-center mt-7">
               <Link
                 to="#"
-                className="
-          group relative
-          inline-flex items-center
-          overflow-hidden
-          rounded-full bg-black
-          px-8 py-3
-          text-sm font-semibold tracking-wide text-white
-          origin-center               
-          transition-transform duration-300
-          group-hover:scale-105        
-        "
+                className="relative inline-flex items-center px-8 py-3 overflow-hidden text-sm font-semibold tracking-wide text-white transition-transform duration-300 origin-center bg-black rounded-full group group-hover:scale-105"
               >
                 <span className="relative z-10">
                   SHOP NOW
@@ -243,12 +201,7 @@ export const HomePageSection = () => {
 
              
                 <span
-                  className="
-            relative z-10 ml-2
-            translate-x-0
-            transition-transform duration-300
-            group-hover:translate-x-2
-          "
+                  className="relative z-10 ml-2 transition-transform duration-300 translate-x-0 group-hover:translate-x-2"
                 >
                   <i className="bi bi-chevron-right"></i>
                 </span>
@@ -262,7 +215,7 @@ export const HomePageSection = () => {
 
    
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="px-4 py-12 mx-auto max-w-7xl sm:px-6 lg:px-8">
       
       </div>
 
@@ -278,85 +231,81 @@ export const HomePageSection = () => {
         }}
       >
 
-        <div className=" absolute inset-0 bg-black/35 z-10" />
+        <div className="absolute inset-0 z-10 bg-black/35" />
 
  
-        <div className=" relative z-20 h-full flex flex-col items-center justify-center text-center px-16 text-white">
+        <div className="relative z-20 flex flex-col items-center justify-center h-full px-16 text-center text-white ">
 
-          <h2 className="pb-2 text-6xl md:text-7xl font-bold mb-4 drop-shadow-lg">
+          <h2 className="pb-2 mb-4 text-6xl font-bold md:text-7xl drop-shadow-lg">
             The Latest Look
           </h2>
 
-          <p className="pb-12 text-xl md:text-3xl max-w-xl mb-8 drop-shadow-md font-medium">
+          <p className="max-w-xl pb-12 mb-8 text-xl font-medium md:text-3xl drop-shadow-md">
             New arrivals have hit the site.<br />
             Shop them all before they all sell out!
           </p>
 
-          <button className="
-     px-7 py-3 bg-black text-white 
-      font-medium rounded-full 
-      hover:bg-red-500 transition shadow-lg
-    ">
+          <button className="py-3 font-medium text-white transition bg-black rounded-full shadow-lg px-7 hover:bg-red-500">
             SHOP NEW ARRIVALS
           </button>
 
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="pt-20 flex justify-center text-2xl font-bold text-gray-900 mb-8 text-center md:text-left">
+      <div className="px-4 py-12 mx-auto max-w-7xl sm:px-6 lg:px-8">
+        <h2 className="flex justify-center pt-20 mb-8 text-2xl font-bold text-center text-gray-900 md:text-left">
           FEATURE PRODUCT
         </h2>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 gap-y-10">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 gap-y-10">
         
         </div>
       </div>
 
 
 
-      <section className="max-w-9xl mx-auto py-16 ">
+      <section className="py-16 mx-auto max-w-9xl ">
     
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid items-center grid-cols-1 gap-12 lg:grid-cols-2">
      
 
           <div>
             <img
               src="https://demo.theme-sky.com/jaroti/wp-content/uploads/2023/02/necklace-2.jpg"
               alt=""
-              className="w-150 h-118 object-cover"
+              className="object-cover w-150 h-118"
             />
           </div>
      
 
           <div className="text-center lg:text-left">
-            <h1 className="text-center text-4xl lg:text-5xl font-extrabold leading-tight">
+            <h1 className="text-4xl font-extrabold leading-tight text-center lg:text-5xl">
               Necklaces and<br />Pendants for Women
             </h1>
 
-            <p className="text-center mt-4 text-gray-500">
+            <p className="mt-4 text-center text-gray-500">
               Now Only $7 – Limited Time Only
             </p>
 
-            <div className="justify-center flex"><button
-              className="justify-center items-center mt-8 px-10 py-4 bg-black text-white rounded-full font-semibold hover:bg-red-500 transition"
+            <div className="flex justify-center"><button
+              className="items-center justify-center px-10 py-4 mt-8 font-semibold text-white transition bg-black rounded-full hover:bg-red-500"
             >
               SHOP NOW
             </button></div>
 
            
-            <div className="mt-10 grid grid-cols-3 gap-6">
+            <div className="grid grid-cols-3 gap-6 mt-10">
               <img
                 src="https://demo.theme-sky.com/jaroti/wp-content/uploads/2023/02/necklace-3.jpg"
-                className="w-full object-cover"
+                className="object-cover w-full"
               />
               <img
                 src="https://demo.theme-sky.com/jaroti/wp-content/uploads/2023/02/necklace-2.jpg"
-                className="w-full object-cover"
+                className="object-cover w-full"
               />
               <img
                 src="https://demo.theme-sky.com/jaroti/wp-content/uploads/2023/02/necklace-1.jpg"
-                className="w-full object-cover"
+                className="object-cover w-full"
               />
             </div>
           </div>
@@ -365,11 +314,11 @@ export const HomePageSection = () => {
 
 
       <section className="py-24">
-        <h2 className="text-center text-xl font-bold tracking-widest pb-12 ">
+        <h2 className="pb-12 text-xl font-bold tracking-widest text-center ">
           SHOP BY CATEGORY
         </h2>
 
-        <div className="font-regular text-sm max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 ">
+        <div className="grid max-w-6xl grid-cols-1 mx-auto text-sm font-regular sm:grid-cols-2 md:grid-cols-4 ">
 
           <ul className="space-y-4">
             <li><a href="" className="hover:text-red-500">Jewelry</a></li>
@@ -401,8 +350,7 @@ export const HomePageSection = () => {
             <li><a href="" className="hover:text-red-500">Gold Plated Sterling Silver</a></li>
             <li><a href="" className="hover:text-red-500">Precious Pieces</a></li>
             <li><a href="" className="hover:text-red-500">Semi Precious Elements</a></li>
-            <li><a href="/shop" className="group flex items-center text-gray-900
-               transition hover:text-red-500 hover:underline ">Shop all <DoubleIcon className="w-3 h-3 transition group-hover:text-red-500" /></a></li>
+            <li><a href="/shop" className="flex items-center text-gray-900 transition group hover:text-red-500 hover:underline ">Shop all <DoubleIcon className="w-3 h-3 transition group-hover:text-red-500" /></a></li>
           </ul>
 
         </div>
@@ -411,11 +359,10 @@ export const HomePageSection = () => {
         <a
           href="https://www.instagram.com"
           target="_blank"
-          className="relative block 
-    group"
+          className="relative block group"
         >
     
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 px-6 ">
+          <div className="grid grid-cols-2 gap-4 px-6 md:grid-cols-3 lg:grid-cols-6 ">
             <div className="h-40">
               <img src={foto6} />
             </div>
@@ -432,27 +379,13 @@ export const HomePageSection = () => {
           </div>
     
           <div
-            className="
-        absolute inset-0
-        flex items-center justify-center
-        pointer-events-none
-        transition-opacity duration-300
-        group-hover:opacity-0
-      "
+            className="absolute inset-0 flex items-center justify-center transition-opacity duration-300 pointer-events-none group-hover:opacity-0"
           >
             <div
-              className="
-          bg-white
-          px-8 py-3
-          rounded-full
-          flex items-center gap-3
-          shadow-xl
-          font-semibold
-          tracking-wide
-        "
+              className="flex items-center gap-3 px-8 py-3 font-semibold tracking-wide bg-white rounded-full shadow-xl "
             >
     
-              <span className="text-black flex gap-1"><i className="bi bi-instagram"></i>INSTASHOP</span>
+              <span className="flex gap-1 text-black"><i className="bi bi-instagram"></i>INSTASHOP</span>
             </div>
           </div>
         </a>
